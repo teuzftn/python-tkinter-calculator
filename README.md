@@ -29,3 +29,7 @@ Este projeto foi desenvolvido para praticar:
 ## Autor
 
 Matheus Biancovilli
+
+## Código Rodando
+
+![Calculadora](calculadora.png)
